@@ -1,6 +1,6 @@
 cask "notchfun" do
-  version "2.0.2"
-  sha256 "1a4475ac0b7d850b0138bc10932a90dcb539e352d1de0479e31fe5319ba8b718"
+  version "2.0.3"
+  sha256 "617ef3229e41ae20201dc096f27b66043dfaf02e21ff1ede577462a5957e2ca9"
 
   # Goes through NotchFun's own backend, which counts the install (anonymously) and
   # redirects to this version's disk image on GitHub Releases.
